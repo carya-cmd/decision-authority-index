@@ -1,0 +1,10 @@
+edition,topic,title,review_month,report,pdf_pages,question
+1,AI pricing,Nobody Approved This Price,2026-10,https://www.witmark.ai/dai-1-ai-pricing.pdf,45,What can the software change without a fresh approval?
+2,AI hiring,The Unauthored Rejection,2026-10,https://www.witmark.ai/dai-2-ai-hiring.pdf,49,Who decided a candidate would go no further?
+3,Tenant screening and leasing,Who Decided You Can’t Live Here?,2026-10,https://www.witmark.ai/dai-3-tenant-screening.pdf,50,Which decision can a prospective tenant challenge?
+4,AI assistants and companions,The Confidant with a Disclaimer,2026-10,https://www.witmark.ai/dai-4-assistants-companions.pdf,52,What control does a person retain over an assistant’s memory and actions?
+5,AI detection and proctoring,Guilty Until Proven Human,2026-10,https://www.witmark.ai/dai-5-detection-proctoring.pdf,49,Who can challenge a writing or exam flag?
+6,Health insurance,Who Denied Your Claim?,2026-10,https://www.witmark.ai/dai-6-health-insurance.pdf,50,What can a patient or doctor ask a human to review?
+7,Triage and placement,Who Gets Seen First?,2026-11,https://www.witmark.ai/dai-7-who-gets-seen-first.pdf,57,"Who reviews one person’s place in a queue, and when?"
+8,Checkout fraud,Mistaken for a Thief: Is the Sale Still Yours?,2026-11,https://www.witmark.ai/dai-8-mistaken-for-a-thief.pdf,46,"If an order is restored, are the item and price still available?"
+9,Corrections across institutions,They Fixed Your Record. Who Fixed the Decision?,2026-11,https://www.witmark.ai/dai-9-they-fixed-your-record.pdf,44,"After a correction, who verifies that the earlier decision was reconsidered?"

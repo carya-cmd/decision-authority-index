@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this release and the relevant original report, edition and page when using a finding."
+type: dataset
+title: "Decision Authority Index. Where the Correction Stops and the nine-edition disclosure dataset"
+authors:
+  - family-names: Cary
+    given-names: Alexandra
+    website: "https://www.alexandracary.com/"
+    orcid: "https://orcid.org/0009-0008-2399-5510"
+version: "1.0.0"
+date-released: 2026-12-31
+repository-code: "https://github.com/carya-cmd/decision-authority-index"
+url: "https://carya-cmd.github.io/decision-authority-index/"
+abstract: "Public disclosure ratings for 226 provider entries across nine editions, with a browser investigation into what is documented after an error is corrected."
+keywords:
+  - AI governance
+  - algorithmic accountability
+  - automated decision making
+  - human oversight
+  - reversibility
+  - evidence
+  - redress
+  - public disclosures
