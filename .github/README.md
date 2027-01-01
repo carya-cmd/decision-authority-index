@@ -1,15 +1,26 @@
 <a href="https://carya-cmd.github.io/decision-authority-index/demos.html"><img src="https://raw.githubusercontent.com/carya-cmd/decision-authority-index/main/.github/on-human-modeling.png" width="100%" alt="On Human Modeling · Decision Authority Index by Alexandra Cary. Try nine demos."></a>
 
 <p align="center">
-  <strong><a href="https://carya-cmd.github.io/decision-authority-index/demos.html">Try nine demos</a></strong> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/decision-authority-index/explorer.html">Search 226 entries</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/decision-authority-index/worksheet.html">Review a disclosure</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite v1.1.0</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/docs/data/editions.csv"><img src="https://raw.githubusercontent.com/carya-cmd/decision-authority-index/main/.github/badges/source.svg" alt="Nine original Decision Authority Index reports and page counts" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/decision-authority-index/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/README.md#citation-and-related-work"><img src="https://raw.githubusercontent.com/carya-cmd/decision-authority-index/main/.github/badges/terms.svg" alt="Rights reserved in original material. See terms and exceptions." height="21"></a>
+  <a href="https://github.com/carya-cmd/decision-authority-index/releases/tag/v1.1.0"><img src="https://raw.githubusercontent.com/carya-cmd/decision-authority-index/main/.github/badges/version.svg" alt="Latest published release v1.1.0" height="21"></a>
+  <a href="https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
 </p>
 
-[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+**Try it in 30 seconds** · [Try the checkout](https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v1.1.0](https://github.com/carya-cmd/decision-authority-index/blob/v1.1.0/CITATION.cff)
+
+Reserve the item during review. Is the original price still available?
+
+From the project root with Python 3.9+ and Node.js 18+, check 904 ratings and 112 scenario combinations offline.
+
+```sh
+python3 -B check.py && node test.js
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/decision-authority-index/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · AI governance · decision authority · human oversight · AI accountability
 
 **Who decides, and who can undo it?**
 
@@ -77,6 +88,17 @@ Cary, Alexandra (2026). *[Decision Authority Index. Nine interactive demos and t
 [Witness Mark](https://www.witmark.ai/) · [Sources and correction policy](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md#reproducibility-and-corrections)
 
 © 2026 Alexandra Cary. All rights reserved except where separately stated. [Font licenses](https://github.com/carya-cmd/decision-authority-index/tree/main/docs/fonts) and third-party terms remain in effect.
+
+<p align="center">
+  <strong><a href="https://carya-cmd.github.io/decision-authority-index/demos.html">Try nine demos</a></strong> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/decision-authority-index/explorer.html">Search 226 entries</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/decision-authority-index/worksheet.html">Review a disclosure</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite v1.1.0</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+</p>
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 ---
 
