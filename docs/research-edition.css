@@ -1,0 +1,305 @@
+/* Research profile · masthead and colophon */
+.ohm-mast, .ohm-colophon {
+  --ohm-ink: #161513;
+  --ohm-wine: #6B1436;
+  --ohm-paper: #F6F1E4;
+  --ohm-type: "Fraunces", Georgia, serif;
+  --ohm-caps: "Archivo", Arial, sans-serif;
+  color: var(--ohm-ink);
+  font-family: var(--ohm-type);
+  font-optical-sizing: auto;
+  box-shadow: none;
+}
+.ohm-mast { margin-top: 0; }
+.ohm-mast .ohm-imprint {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: clamp(1.1rem, 2.3vw, 2rem) 0 1.1rem;
+  border: 0;
+  box-shadow: none;
+}
+.ohm-mast .ohm-imprint .ohm-book {
+  order: 0;
+  color: var(--ohm-ink);
+  font: italic 400 clamp(1rem, 1.5vw, 1.22rem)/1.26 var(--ohm-type);
+  text-wrap: balance;
+  text-align: left;
+}
+.ohm-mast .ohm-imprint .ohm-name,
+.ohm-colophon .ohm-title {
+  color: var(--ohm-wine);
+  font: 600 .675rem/1.5 var(--ohm-caps);
+  text-transform: uppercase;
+  letter-spacing: .235em;
+}
+.ohm-mast .ohm-imprint .ohm-name span {
+  display: block;
+  color: var(--ohm-ink);
+  text-transform: none;
+  font: italic 300 clamp(2.6rem, 4.9vw, 4rem)/1.12 var(--ohm-type);
+  letter-spacing: -.012em;
+  margin: 0 0 .38rem;
+  padding: 0;
+}
+.ohm-mast .ohm-imprint .ohm-ribbon {
+  position: static;
+  justify-self: end;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  background: none;
+  color: var(--ohm-ink);
+  font: 600 .76rem/1.4 var(--ohm-caps);
+  letter-spacing: .15em;
+  clip-path: none;
+  box-shadow: none;
+  min-height: 44px;
+  height: auto;
+  width: auto;
+  padding: 0 .45rem;
+}
+.ohm-mast .ohm-imprint .ohm-ribbon svg { width: 19px; height: 19px; }
+.ohm-mast .ohm-imprint .ohm-ribbon:is(:hover, :focus-visible) {
+  background: #FECF1F;
+  color: var(--ohm-ink);
+  text-decoration: none;
+  box-shadow: none;
+}
+.ohm-mast .ohm-contents {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 clamp(1rem, 3vw, 2.7rem);
+  border-block: 4px double var(--ohm-ink);
+  box-shadow: none;
+  font: 600 .72rem/1.45 var(--ohm-caps);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+}
+.ohm-mast .ohm-contents a { min-height: 40px; }
+.ohm-mast .ohm-contents a:is(:hover, [aria-current="page"]) { text-underline-offset: .42em; }
+.ohm-mast a:focus-visible, .ohm-colophon a:focus-visible {
+  outline: 2px solid var(--ohm-wine);
+  outline-offset: 2px;
+}
+.ohm-colophon {
+  border-top: 4px double var(--ohm-ink);
+  margin-top: 2rem;
+  padding: 1.7rem 0 1.4rem;
+}
+.ohm-colophon .ohm-shelf {
+  border-bottom: 1px solid var(--ohm-ink);
+  color: var(--ohm-ink);
+  font: italic 400 clamp(1rem, 1.42vw, 1.15rem)/1.35 var(--ohm-type);
+}
+.ohm-colophon .ohm-infos {
+  gap: 0 1.1rem;
+  font: 500 .69rem/1.5 var(--ohm-caps);
+  color: var(--ohm-ink);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.ohm-colophon .ohm-infos span { font-weight: 500; color: var(--ohm-wine); }
+@media (max-width: 900px) {
+  .ohm-mast .ohm-imprint {
+    grid-template-columns: 1fr auto;
+    row-gap: .32rem;
+    padding: 1rem 0 .2rem;
+  }
+  .ohm-mast .ohm-imprint .ohm-name {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: .625rem;
+  }
+  .ohm-mast .ohm-imprint .ohm-name span {
+    font-size: clamp(1.55rem, 8.3vw, 3.4rem);
+    margin-bottom: .2rem;
+  }
+  .ohm-mast .ohm-imprint .ohm-book { font-size: clamp(.92rem, 3.5vw, 1.1rem); }
+  .ohm-mast .ohm-imprint .ohm-ribbon { padding: 0 .15rem; font-size: .68rem; }
+  .ohm-mast .ohm-contents {
+    column-gap: clamp(.65rem, 2.5vw, 1.3rem);
+    font-size: clamp(.63rem, 2.55vw, .72rem);
+    letter-spacing: .085em;
+  }
+}
+@media (max-width: 590px) {
+  .ohm-colophon .ohm-shelf { flex-direction: column; }
+  .ohm-colophon .ohm-infos { font-size: .65rem; gap: 0 .85rem; }
+}
+@media print {
+  .ohm-mast .ohm-imprint .ohm-ribbon, .ohm-mast .ohm-contents, .ohm-colophon { display: none; }
+}
+/* End shared masthead and colophon */
+
+/* Decision Authority Index · On Human Modeling */
+:root {
+  --bg:#F6F1E4;
+  --ink:#161513;
+  --red:#6B1436;
+  --gold:#FECF1F;
+  --mute:#514b43;
+  --line:rgb(22 21 19 / .33);
+  --soft:rgb(254 207 31 / .16);
+  --dai-rule:var(--ink);
+  --dai-sheet:#fcf9f0;
+  --dai-dark:#4b1027;
+  --serif:Fraunces,Georgia,serif;
+  --display:var(--serif);
+  --sans:Archivo,Arial,sans-serif;
+}
+body {font-weight:300;font-optical-sizing:auto}
+::selection {background:var(--gold);color:var(--ink)}
+main :is(h1,h2,h3,.count,.score) {font-weight:400}
+main h1 em {font-style:italic;font-weight:300}
+main .eyebrow {font:600 .69rem/1.6 var(--sans);letter-spacing:.18em}
+main .eyebrow a {color:inherit}
+.decision-plate {margin:0;text-align:center;min-width:0}
+.decision-plate svg {display:block;width:100%;height:auto}
+.decision-plate .part {cursor:pointer}
+.decision-plate .part:is(:hover,:focus-visible) path {stroke:var(--red);stroke-width:1.6;fill:var(--gold)}
+.decision-plate figcaption {margin:.35em auto 0;font:italic 400 clamp(16px,1.37vw,19px)/1.4 var(--serif);text-wrap:balance}
+.decision-plate figcaption a {color:inherit;text-decoration:none}
+.decision-plate figcaption a:hover {text-decoration:underline;color:var(--red)}
+
+@media screen {
+  .wrap,.ohm-mast,.ohm-colophon {width:min(90%,1120px)}
+  main .dek {color:var(--ink);font-weight:400;line-height:1.4}
+  main :is(.case-top,.intro) h1 {font-size:clamp(41px,5.1vw,73px);line-height:1.1;margin:.25em 0 .24em}
+  main :is(.case-top,.intro) .dek {max-width:35em;text-wrap:balance}
+  main .author, main .actions a:not(.primary), main .library .open, main .collection aside a {
+    font:600 .73rem/1.65 var(--sans);text-transform:uppercase;letter-spacing:.105em
+  }
+  main .author a,main .collection aside a,main .actions a:not(.primary) {color:var(--ink)}
+  main :is(.author a,.collection aside a,.actions a:not(.primary)):hover {color:var(--red)}
+  main .author {color:var(--red)}
+  main .section {border-top:1px solid var(--ink);box-shadow:none}
+  main .section>h2 {font-size:clamp(34px,3.7vw,50px);line-height:1.12}
+  main .section:has(>.eyebrow) {border-top:0}
+  main :is(.section,.case-top,.intro)>.eyebrow {
+    display:flex;justify-content:center;align-items:center;gap:clamp(8px,1.8vw,26px);
+    text-align:center;text-wrap:balance
+  }
+  main :is(.section,.case-top,.intro)>.eyebrow::before,
+  main :is(.section,.case-top,.intro)>.eyebrow::after {
+    content:"";height:1px;flex:1 0 .6em;background:var(--ink)
+  }
+  main .section:has(>.eyebrow)>h2 {text-align:center;margin-block:.55em}
+  main .section:has(>.eyebrow)>.lead {margin-inline:auto}
+  main .section:has(>.eyebrow)>.actions {justify-content:center}
+  main .section:not(.evidence) h2+.lead::first-letter {
+    float:left;font:400 3.3em/.87 var(--serif);margin:.07em .075em 0 0;color:var(--red)
+  }
+  main .case-top>.eyebrow {flex-wrap:wrap;gap:0 .8em}
+  main .case-top>.eyebrow::before, main .case-top>.eyebrow::after {min-width:0;flex-basis:0}
+  main :is(button,.primary) {
+    border:1px solid var(--ink);background:none;color:var(--ink);font:600 .87rem/1.35 var(--sans);
+    border-radius:5px;letter-spacing:.015em
+  }
+  main .primary {background:var(--gold);color:var(--ink)}
+  main :is(button,.primary):hover:not(:disabled) {color:var(--bg);background:var(--ink)}
+  main :is(input:not([type=radio]),select,textarea) {border-color:#6b665e}
+  main :is(input,textarea)::placeholder {color:#665c51}
+  main :is(.fighead,.fields,.source,.question) select {background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%236B1436' stroke-width='2'/%3E%3C/svg%3E")}
+  main :focus-visible {outline-color:var(--red)}
+  main a:focus-visible {text-decoration:underline}
+
+  /* The original nine linked illustrations accompany both ways into the Index. */
+  main .collection, main .further {
+    display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+    gap:22px 6%;align-items:center;padding:clamp(35px,4.5vw,65px) 0
+  }
+  main .collection>div:first-child {align-self:end;grid-column:1;grid-row:1}
+  main .collection h1 {font-size:clamp(48px,5.25vw,75px);line-height:1.07}
+  main .collection aside {grid-column:1;grid-row:2;align-self:start;padding:17px 0 0;border:0;border-top:1px solid var(--ink);margin:0}
+  main .collection aside p {font-size:17px;line-height:1.5;color:var(--ink)}
+  main .collection aside a {display:inline-block;margin:0 1.1em .5em 0}
+  main .collection .decision-plate {grid-column:2;grid-row:1/3}
+  main .further h2 {line-height:1.1}
+  main .directory article {border-color:var(--ink);padding:23px 0 29px}
+  main .directory article .eyebrow {min-height:0}
+  main .directory :is(h2,h3) {font-size:clamp(26px,2.25vw,33px);line-height:1.17;margin:.4em 0}
+  main .directory p {color:var(--ink);line-height:1.5;font-size:17px}
+  main .library a:is(:hover,:focus-visible) h2 {color:var(--red)}
+  main .library a:is(:hover,:focus-visible) .open {text-decoration:none;background:var(--gold);color:var(--ink)}
+  main .library .open {align-self:flex-start;border-bottom:1px solid}
+
+  /* Cases and evidence records. Keep focus and selected states distinct. */
+  main :is(.sim,.figure) {border-top:1px solid var(--ink);box-shadow:none}
+  main :is(.panel,.source) {border-block:4px double var(--ink);box-shadow:none;background:rgb(255 255 255 / .24)}
+  main .sim .panel h2,main #conclusion,main #total {color:var(--ink);line-height:1.12}
+  #scenario label:has(:checked), .exercise label:has(:checked) {
+    border-left-color:var(--ink);background:rgb(254 207 31 / .32);color:var(--ink)
+  }
+  #scenario legend,.exercise legend {font:400 1.14rem/1.35 var(--serif)}
+  #scenario h2 {font-weight:400}
+  #scenario noscript p {margin-bottom:1rem}
+  #scenario label,.exercise label {font-weight:500}
+  main .bill :is(dt,dd) {border-top:1px dotted var(--line)}
+  main .bill dd strong {background:var(--gold);border-color:var(--ink);color:var(--ink)}
+  main .compare {border-top:1px solid var(--ink)}
+  main .evidence .fine {margin-inline:auto;text-align:center;text-wrap:balance}
+  main .follow h2 {font:italic 400 clamp(28px,2.58vw,38px)/1.25 var(--serif)}
+  main .hero h1 {font-size:min(5.42vw,70px);line-height:1.08}
+  main .fighead h2 {color:var(--ink);font-size:clamp(17px,1.55vw,21px)}
+  main .stat {grid-template-columns:minmax(max-content,27%) minmax(0,1fr)}
+  main .marks i:not(.yes), main .trail li:before {border-color:var(--ink)}
+  main .marks .yes,main .trail li.found:before {background:var(--gold);border-color:var(--ink)}
+  main .trail li:not(:last-child):after {background:var(--ink)}
+  main .work .question legend {color:var(--ink)}
+  main tbody tr:hover {background:var(--soft)}
+  main thead {background:transparent}
+  main thead th {border-block:1px solid var(--ink)}
+}
+@media screen and (max-width:960px) {
+  main .collection, main .further {column-gap:4%;grid-template-columns:1.1fr 1fr}
+  main .hero .actions {gap:16px}
+}
+@media screen and (max-width:780px) {
+  main .collection,main .further {display:block;padding-block:2rem;text-align:center}
+  main .collection h1 {font-size:clamp(40px,9vw,58px)}
+  main .collection .author {justify-content:center}
+  main .collection .dek {margin-inline:auto;text-wrap:balance}
+  main .collection aside {margin:1.25rem auto 0}
+  main .collection aside p {margin:8px auto 12px;max-width:32em;text-wrap:balance}
+  main .collection aside a {margin:5px 8px}
+  main .decision-plate {max-width:400px;margin:1.6rem auto 0}
+  main .further .actions {justify-content:center}
+  main .further .lead {text-align:left}
+  main .hero h1 {font-size:clamp(35px,9.8vw,66px)}
+  main .hero .dek {max-width:31em}
+  main .case-top h1, main .intro h1 {font-size:clamp(34px,8.6vw,54px)}
+  main .case-top>.eyebrow {display:block}
+  main .case-top>.eyebrow::before,main .case-top>.eyebrow::after {display:none}
+  main .sim {margin-top:0}
+  main .follow .actions {align-items:flex-start}
+  main .eyebrow {font-size:.66rem;letter-spacing:.125em}
+  main .author,main .actions a:not(.primary),main .library .open,main .collection aside a {letter-spacing:.08em}
+}
+@media screen and (max-width:560px) {
+  main .fighead select {font-size:16px}
+  main .stat {gap:12px}
+  main .count {font-size:clamp(30px,9.5vw,40px)}
+  main .follow .actions {width:100%}
+  main .section>h2 {font-size:clamp(28px,7.5vw,38px)}
+  main .directory article .eyebrow {min-height:0}
+  main .directory article {padding:18px 0 24px}
+}
+@media screen and (max-width:450px) {
+  .ohm-mast .ohm-contents {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:0}
+  .ohm-mast .ohm-contents a {grid-column:span 2;min-height:36px}
+  .ohm-mast .ohm-contents a:nth-child(n+4) {grid-column:span 3}
+}
+@media (forced-colors:active) {
+  main .marks .yes, main .trail li.found:before {background:Highlight;forced-color-adjust:none}
+  #scenario label:has(:checked), .exercise label:has(:checked) {border-left-color:Highlight}
+  main :is(.fighead,.fields,.source,.question) select {background-image:none}
+}
+@media print {
+  .decision-plate {max-width:66mm;margin-inline:auto}
+  .decision-plate figcaption {font-size:10pt}
+}

@@ -1,6 +1,6 @@
 # Decision Authority Index
 
-[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **Who decides, and who can undo it?**
 

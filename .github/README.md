@@ -4,10 +4,12 @@
   <strong><a href="https://carya-cmd.github.io/decision-authority-index/demos.html">Try nine demos</a></strong> &nbsp; · &nbsp;
   <a href="https://carya-cmd.github.io/decision-authority-index/explorer.html">Search 226 entries</a> &nbsp; · &nbsp;
   <a href="https://carya-cmd.github.io/decision-authority-index/worksheet.html">Review a disclosure</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite v1.1.0</a>
+  <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite v1.1.0</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
 </p>
 
-[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **Who decides, and who can undo it?**
 
