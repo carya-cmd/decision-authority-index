@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Approved This Price? | AI pricing · Alexandra Cary</title>
+<meta name="author" content="Alexandra Cary">
+<meta name="description" content="Test how AI pricing rules determine whether a hotel rate changes without human approval. Explore Alexandra Cary’s Decision Authority Index and 25 vendor entries.">
+<link rel="canonical" href="https://carya-cmd.github.io/decision-authority-index/ai-pricing.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Decision Authority Index">
+<meta property="og:title" content="Who Approved This Price? | AI pricing · Alexandra Cary"><meta property="og:description" content="Test how AI pricing rules determine whether a hotel rate changes without human approval. Explore Alexandra Cary’s Decision Authority Index and 25 vendor entries.">
+<meta property="og:url" content="https://carya-cmd.github.io/decision-authority-index/ai-pricing.html"><meta property="og:image" content="https://carya-cmd.github.io/decision-authority-index/cards/1.jpg">
+<meta property="og:image:alt" content="Who Approved This Price? Among 25 entries, 5 earned Documented for decision authority, 5 for reversibility, 0 for independent evidence and 1 for accountability.">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demos.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","url":"https://carya-cmd.github.io/decision-authority-index/ai-pricing.html","name":"Who Approved This Price?","description":"Test how AI pricing rules determine whether a hotel rate changes without human approval. Explore Alexandra Cary’s Decision Authority Index and 25 vendor entries.","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"},"image":"https://carya-cmd.github.io/decision-authority-index/cards/1.jpg","isPartOf":{"@type":"WebSite","name":"Decision Authority Index","url":"https://carya-cmd.github.io/decision-authority-index/"},"about":"AI pricing","learningResourceType":"Interactive exercise","isBasedOn":{"@type":"Report","name":"Nobody Approved This Price","url":"https://www.witmark.ai/dai-1-ai-pricing.pdf","author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"}},"teaches":"What can the software change without a fresh approval?"}</script>
+<script src="scenarios.js" defer></script>
+<script src="demo.js" defer></script>
+</head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap mast"><a class="brand" href="demos.html"><img src="mark.svg" width="33" height="33" alt="">Decision Authority Index</a>
+<nav aria-label="Main"><a href="demos.html">All demos</a><a href="explorer.html">Ratings</a><a href="worksheet.html">Worksheet</a><a href="https://github.com/carya-cmd/decision-authority-index">GitHub ↗</a></nav></div></header>
+<main class="wrap" id="main">
+
+<section class="case-top">
+<div class="eyebrow"><a href="demos.html">Edition 01 of 09</a> &nbsp; / &nbsp; AI pricing</div>
+<h1>Who Approved This <em>Price?</em></h1>
+<p class="dek">A room costs $180. Pricing software proposes a higher rate. The manager set a limit but has yet to see this proposal. What price can a guest book?</p>
+<div class="author"><span>By <a href="https://www.alexandracary.com/">Alexandra Cary</a></span><a href="#evidence">Published evidence ↓</a></div>
+</section>
+<section class="sim split" id="experiment" aria-label="Interactive scenario">
+<div id="scenario" data-edition="1">
+<h2>Change the rules</h2>
+<noscript><p>The original settings are shown. Turn on JavaScript to try other choices.</p></noscript>
+<fieldset><legend>Proposed room rate</legend>
+<label><input type="radio" name="proposal" value="0">$190</label>
+<label><input type="radio" name="proposal" value="1" checked>$220</label>
+<label><input type="radio" name="proposal" value="2">$250</label></fieldset>
+<fieldset><legend>Manager’s automatic pricing limit</legend>
+<label><input type="radio" name="ceiling" value="0">$200</label>
+<label><input type="radio" name="ceiling" value="1" checked>$220</label>
+<label><input type="radio" name="ceiling" value="2">$240</label></fieldset>
+<fieldset><legend>When must a manager approve the rate?</legend>
+<label><input type="radio" name="approval" value="0" checked>Only above the limit</label>
+<label><input type="radio" name="approval" value="1">Before every change</label></fieldset>
+<div class="actions"><button type="button" id="reset">Reset</button><button type="button" id="copy">Copy scenario link</button><a href="#outcome">Result ↓</a></div>
+<input id="permalink" type="text" aria-label="Scenario link" readonly hidden>
+<p id="copy-status" role="status"></p>
+</div>
+<div class="panel" id="outcome">
+<div class="eyebrow">Fictional exercise &nbsp; / &nbsp; Your result</div>
+<div aria-live="polite" aria-atomic="true">
+<h2 id="verdict">$220 goes live.</h2>
+<p id="detail">The rule includes the limit itself. The manager approved the rule. The software selected and posted this particular rate.</p>
+<dl class="bill"><dt>Previous rate</dt><dd id="result0">$180</dd><dt>Proposed change</dt><dd id="result1">+$40</dd><dt>Publication</dt><dd id="result2">Automatic</dd></dl>
+</div>
+<div class="compare">
+<div class="eyebrow">Change just one thing</div>
+<p><span id="change"></span><span id="option"></span></p>
+<p id="compare-note"></p>
+<p class="what" id="whatif"></p>
+<button type="button" class="primary" id="compare">Apply this change</button>
+</div></div></section>
+<section class="section evidence" id="evidence">
+<div class="eyebrow">Published evidence &nbsp; / &nbsp; October 2026 review</div>
+<h2>Nobody Approved This Price</h2>
+<p class="lead">All 25 pricing vendors described at least part of what their software could do on its own. The Index rated five accounts as Documented and 20 as Partial. <a href="https://www.witmark.ai/dai-1-ai-pricing.pdf#page=7">PDF p. 7 ↗</a></p>
+<div class="split"><article><h3>Pricefx</h3>
+<p>Pricefx says its AI cannot change prices on its own. Customers set approval thresholds, and the system blocks or escalates changes that cross a limit.</p>
+<a href="https://www.witmark.ai/dai-1-ai-pricing.pdf#page=19">Read the passage · PDF p. 19 ↗</a></article>
+<article><h3>Quicklizard</h3>
+<p>Quicklizard describes a pricing team setting limits such as margin floors and maximum prices. Within those limits, updates can run automatically when the rules are met.</p>
+<a href="https://www.witmark.ai/dai-1-ai-pricing.pdf#page=26">Read the passage · PDF p. 26 ↗</a></article></div>
+<p class="fine">The Index records what providers disclosed at the time of review. The fictional rules and outcomes above do not describe either provider. PDF page numbers count the cover.</p>
+<div class="actions"><a class="primary" href="explorer.html?edition=1#ratings">Explore 25 entries →</a><a href="https://www.witmark.ai/dai-1-ai-pricing.pdf">Read edition 1 ↗</a><a href="worksheet.html">Try the worksheet</a></div>
+</section>
+<section class="section follow"><div><div class="eyebrow">Ask about your own system</div><h2>If the price changes at midnight, whose approval would appear in the log for that particular change?</h2></div>
+<div class="actions"><a class="primary" href="ai-hiring.html">Next · Who Rejected You? →</a><a href="demos.html">All nine demos</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="by" href="https://www.alexandracary.com/">Alexandra Cary</a> <span> / </span> <a href="https://www.alexandracary.com/papers">On Human Modeling</a>
+<p>Public disclosure research · 2026 · Version 1.1.0</p></div>
+<div><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md">Method and data guide</a><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite the Index</a><a href="https://github.com/carya-cmd/decision-authority-index">Source code ↗</a></div></div></footer>
+</body></html>

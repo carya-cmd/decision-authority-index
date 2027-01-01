@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Denied Your Claim? | Health insurance · Alexandra Cary</title>
+<meta name="author" content="Alexandra Cary">
+<meta name="description" content="Trace a health insurance claim from a missing document to a denial or approval. Explore automated decisions, human review and the timing of new evidence.">
+<link rel="canonical" href="https://carya-cmd.github.io/decision-authority-index/health-insurance-claims.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Decision Authority Index">
+<meta property="og:title" content="Who Denied Your Claim? | Health insurance · Alexandra Cary"><meta property="og:description" content="Trace a health insurance claim from a missing document to a denial or approval. Explore automated decisions, human review and the timing of new evidence.">
+<meta property="og:url" content="https://carya-cmd.github.io/decision-authority-index/health-insurance-claims.html"><meta property="og:image" content="https://carya-cmd.github.io/decision-authority-index/cards/6.jpg">
+<meta property="og:image:alt" content="Who Denied Your Claim? Among 25 entries, 7 earned Documented for decision authority, 7 for reversibility, 0 for independent evidence and 5 for accountability.">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demos.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","url":"https://carya-cmd.github.io/decision-authority-index/health-insurance-claims.html","name":"Who Denied Your Claim?","description":"Trace a health insurance claim from a missing document to a denial or approval. Explore automated decisions, human review and the timing of new evidence.","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"},"image":"https://carya-cmd.github.io/decision-authority-index/cards/6.jpg","isPartOf":{"@type":"WebSite","name":"Decision Authority Index","url":"https://carya-cmd.github.io/decision-authority-index/"},"about":"Health insurance","learningResourceType":"Interactive exercise","isBasedOn":{"@type":"Report","name":"Who Denied Your Claim?","url":"https://www.witmark.ai/dai-6-health-insurance.pdf","author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"}},"teaches":"What can a patient or doctor ask a human to review?"}</script>
+<script src="scenarios.js" defer></script>
+<script src="demo.js" defer></script>
+</head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap mast"><a class="brand" href="demos.html"><img src="mark.svg" width="33" height="33" alt="">Decision Authority Index</a>
+<nav aria-label="Main"><a href="demos.html">All demos</a><a href="explorer.html">Ratings</a><a href="worksheet.html">Worksheet</a><a href="https://github.com/carya-cmd/decision-authority-index">GitHub ↗</a></nav></div></header>
+<main class="wrap" id="main">
+
+<section class="case-top">
+<div class="eyebrow"><a href="demos.html">Edition 06 of 09</a> &nbsp; / &nbsp; Health insurance</div>
+<h1>Who Denied Your <em>Claim?</em></h1>
+<p class="dek">On day zero, a health plan’s software finds a document missing from a claim. When does a request for paperwork become a refusal to pay?</p>
+<div class="author"><span>By <a href="https://www.alexandracary.com/">Alexandra Cary</a></span><a href="#evidence">Published evidence ↓</a></div>
+</section>
+<section class="sim split" id="experiment" aria-label="Interactive scenario">
+<div id="scenario" data-edition="6">
+<h2>Change the rules</h2>
+<noscript><p>The original settings are shown. Turn on JavaScript to try other choices.</p></noscript>
+<fieldset><legend>May the rule deny payment immediately?</legend>
+<label><input type="radio" name="authority" value="0" checked>No, a reviewer must decide</label>
+<label><input type="radio" name="authority" value="1">Yes, subject to review</label></fieldset>
+<fieldset><legend>When does a reviewer open the claim?</legend>
+<label><input type="radio" name="review" value="0" checked>Day 2</label>
+<label><input type="radio" name="review" value="1">Day 5</label>
+<label><input type="radio" name="review" value="2">No review</label></fieldset>
+<fieldset><legend>When does the missing document arrive?</legend>
+<label><input type="radio" name="records" value="0">Day 1</label>
+<label><input type="radio" name="records" value="1" checked>Day 3</label>
+<label><input type="radio" name="records" value="2">Day 6</label></fieldset>
+<div class="actions"><button type="button" id="reset">Reset</button><button type="button" id="copy">Copy scenario link</button><a href="#outcome">Result ↓</a></div>
+<input id="permalink" type="text" aria-label="Scenario link" readonly hidden>
+<p id="copy-status" role="status"></p>
+</div>
+<div class="panel" id="outcome">
+<div class="eyebrow">Fictional exercise &nbsp; / &nbsp; Your result</div>
+<div aria-live="polite" aria-atomic="true">
+<h2 id="verdict">The reviewer denies the claim.</h2>
+<p id="detail">The rule can only flag a missing document. The reviewer sees an incomplete file. The document arrives later and triggers no further review.</p>
+<dl class="bill"><dt>Day 0</dt><dd id="result0">Flagged</dd><dt>Document</dt><dd id="result1">Day 3</dd><dt>Human decision</dt><dd id="result2">Denied on day 2</dd></dl>
+</div>
+<div class="compare">
+<div class="eyebrow">Change just one thing</div>
+<p><span id="change"></span><span id="option"></span></p>
+<p id="compare-note"></p>
+<p class="what" id="whatif"></p>
+<button type="button" class="primary" id="compare">Apply this change</button>
+</div></div></section>
+<section class="section evidence" id="evidence">
+<div class="eyebrow">Published evidence &nbsp; / &nbsp; October 2026 review</div>
+<h2>Who Denied Your Claim?</h2>
+<p class="lead">Eight of 14 prior authorization vendors said software could not decide clinical denials. Among 11 claims vendors, only one specified human sign-off on every adverse finding, and only for one product. <a href="https://www.witmark.ai/dai-6-health-insurance.pdf#page=4">PDF p. 4 ↗</a></p>
+<div class="split"><article><h3>Cohere Health</h3>
+<p>Cohere reserved clinical denials for human experts. Its Humana FAQ described a chance for the ordering doctor to speak with a specialist in the same field before denial.</p>
+<a href="https://www.witmark.ai/dai-6-health-insurance.pdf#page=24">Read the passage · PDF p. 24 ↗</a></article>
+<article><h3>Gainwell Technologies</h3>
+<p>For Clinical Claim Review, Gainwell described clinician sign-off before notifying providers. The Index found no explanation of who reviews records submitted in response.</p>
+<a href="https://www.witmark.ai/dai-6-health-insurance.pdf#page=40">Read the passage · PDF p. 40 ↗</a></article></div>
+<p class="fine">The Index records what providers disclosed at the time of review. The fictional rules and outcomes above do not describe either provider. PDF page numbers count the cover.</p>
+<div class="actions"><a class="primary" href="explorer.html?edition=6#ratings">Explore 25 entries →</a><a href="https://www.witmark.ai/dai-6-health-insurance.pdf">Read edition 6 ↗</a><a href="worksheet.html">Try the worksheet</a></div>
+</section>
+<section class="section follow"><div><div class="eyebrow">Ask about your own system</div><h2>What does the record show about who had authority to refuse payment at each point?</h2></div>
+<div class="actions"><a class="primary" href="queue-priority.html">Next · Who Moved You Back? →</a><a href="demos.html">All nine demos</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="by" href="https://www.alexandracary.com/">Alexandra Cary</a> <span> / </span> <a href="https://www.alexandracary.com/papers">On Human Modeling</a>
+<p>Public disclosure research · 2026 · Version 1.1.0</p></div>
+<div><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md">Method and data guide</a><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite the Index</a><a href="https://github.com/carya-cmd/decision-authority-index">Source code ↗</a></div></div></footer>
+</body></html>

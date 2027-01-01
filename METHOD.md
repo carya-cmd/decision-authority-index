@@ -4,6 +4,14 @@ The unit is one provider as examined in one edition. The reports study what a pe
 
 This release transcribes the [nine published reports](docs/data/editions.csv) and adds a browser interface. It records no new assessments of the providers. Editions 1–6 concern October 2026 materials, and editions 7–9 concern November 2026 materials. Later changes to vendor pages do not alter those snapshots.
 
+## How the exercises work
+
+The eight new cases use invented amounts, deadlines, people and policies. Each exercise has three controls. The rules in [scenarios.js](docs/scenarios.js) determine an outcome for every combination. The [page controls](docs/demo.js) compare each possible single change with the current setting, favoring one that changes the result. If no single change alters the headline, the page says so. Reset restores the original example.
+
+A share link records three zero-based option numbers. Unknown or invalid choices revert to the original value of the affected control. For example, ticket B starts second. If D and E move to the front, the queue becomes D, E, A, B, C. At ten minutes per appointment, the wait rises from ten minutes to 30. With alerts only, B stays second. These waiting times illustrate the chosen rule. The Index does not estimate waiting times in practice.
+
+The exercises run in the browser. They collect no personal details. The public links open GitHub Pages, and report links open the publisher’s site. Those hosts receive ordinary web requests. The offline files also work directly from disk.
+
 ## Inspect a row
 
 1. In [the ratings](docs/data/ratings.csv), find Experian in Edition 9. Open the source link to [PDF page 22](https://www.witmark.ai/dai-9-they-fixed-your-record.pdf#page=22), printed page 21. Continue onto the following page.

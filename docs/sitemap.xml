@@ -1,1 +1,15 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://carya-cmd.github.io/decision-authority-index/</loc></url><url><loc>https://carya-cmd.github.io/decision-authority-index/explorer.html</loc></url><url><loc>https://carya-cmd.github.io/decision-authority-index/worksheet.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/demos.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/ai-pricing.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/ai-hiring.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/tenant-screening.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/ai-assistant-memory.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/ai-detection.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/health-insurance-claims.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/queue-priority.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/explorer.html</loc></url>
+  <url><loc>https://carya-cmd.github.io/decision-authority-index/worksheet.html</loc></url>
+</urlset>

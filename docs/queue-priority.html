@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Moved You Back? | Triage and placement · Alexandra Cary</title>
+<meta name="author" content="Alexandra Cary">
+<meta name="description" content="Move priority alerts through an appointment queue. See whose wait changes and compare the public evidence about AI triage and worklist prioritization.">
+<link rel="canonical" href="https://carya-cmd.github.io/decision-authority-index/queue-priority.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Decision Authority Index">
+<meta property="og:title" content="Who Moved You Back? | Triage and placement · Alexandra Cary"><meta property="og:description" content="Move priority alerts through an appointment queue. See whose wait changes and compare the public evidence about AI triage and worklist prioritization.">
+<meta property="og:url" content="https://carya-cmd.github.io/decision-authority-index/queue-priority.html"><meta property="og:image" content="https://carya-cmd.github.io/decision-authority-index/cards/7.jpg">
+<meta property="og:image:alt" content="Who Moved You Back? Among 25 entries, 4 earned Documented for decision authority, 0 for reversibility, 3 for independent evidence and 4 for accountability.">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demos.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","url":"https://carya-cmd.github.io/decision-authority-index/queue-priority.html","name":"Who Moved You Back?","description":"Move priority alerts through an appointment queue. See whose wait changes and compare the public evidence about AI triage and worklist prioritization.","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"},"image":"https://carya-cmd.github.io/decision-authority-index/cards/7.jpg","isPartOf":{"@type":"WebSite","name":"Decision Authority Index","url":"https://carya-cmd.github.io/decision-authority-index/"},"about":"Triage and placement","learningResourceType":"Interactive exercise","isBasedOn":{"@type":"Report","name":"Who Gets Seen First?","url":"https://www.witmark.ai/dai-7-who-gets-seen-first.pdf","author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":"https://orcid.org/0009-0008-2399-5510"}},"teaches":"Who reviews one person’s place in a queue, and when?"}</script>
+<script src="scenarios.js" defer></script>
+<script src="demo.js" defer></script>
+</head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap mast"><a class="brand" href="demos.html"><img src="mark.svg" width="33" height="33" alt="">Decision Authority Index</a>
+<nav aria-label="Main"><a href="demos.html">All demos</a><a href="explorer.html">Ratings</a><a href="worksheet.html">Worksheet</a><a href="https://github.com/carya-cmd/decision-authority-index">GitHub ↗</a></nav></div></header>
+<main class="wrap" id="main">
+
+<section class="case-top">
+<div class="eyebrow"><a href="demos.html">Edition 07 of 09</a> &nbsp; / &nbsp; Triage and placement</div>
+<h1>Who Moved You <em>Back?</em></h1>
+<p class="dek">You hold ticket B. Five people arrive in order, A through E, before the desk opens. If someone else gets an alert, does your wait change?</p>
+<div class="author"><span>By <a href="https://www.alexandracary.com/">Alexandra Cary</a></span><a href="#evidence">Published evidence ↓</a></div>
+</section>
+<section class="sim split" id="experiment" aria-label="Interactive scenario">
+<div id="scenario" data-edition="7">
+<h2>Change the rules</h2>
+<noscript><p>The original settings are shown. Turn on JavaScript to try other choices.</p></noscript>
+<fieldset><legend>Who gets a priority alert?</legend>
+<label><input type="radio" name="flag" value="0" checked>D only</label>
+<label><input type="radio" name="flag" value="1">D and E</label>
+<label><input type="radio" name="flag" value="2">Nobody</label></fieldset>
+<fieldset><legend>How does the desk use alerts?</legend>
+<label><input type="radio" name="move" value="0" checked>Move flagged tickets to the front</label>
+<label><input type="radio" name="move" value="1">Show alerts beside the list</label></fieldset>
+<fieldset><legend>Minutes per appointment</legend>
+<label><input type="radio" name="pace" value="0">Five</label>
+<label><input type="radio" name="pace" value="1" checked>Ten</label>
+<label><input type="radio" name="pace" value="2">Fifteen</label></fieldset>
+<div class="actions"><button type="button" id="reset">Reset</button><button type="button" id="copy">Copy scenario link</button><a href="#outcome">Result ↓</a></div>
+<input id="permalink" type="text" aria-label="Scenario link" readonly hidden>
+<p id="copy-status" role="status"></p>
+</div>
+<div class="panel" id="outcome">
+<div class="eyebrow">Fictional exercise &nbsp; / &nbsp; Your result</div>
+<div aria-live="polite" aria-atomic="true">
+<h2 id="verdict">You wait 10 more minutes.</h2>
+<p id="detail">Your ticket never received a flag. Moving D ahead of you increases your wait from 10 to 20 minutes.</p>
+<dl class="bill"><dt>Original order</dt><dd id="result0">A  B  C  D  E</dd><dt>Service order</dt><dd id="result1">D  A  B  C  E</dd><dt>Your wait</dt><dd id="result2">20 min</dd></dl>
+</div>
+<div class="compare">
+<div class="eyebrow">Change just one thing</div>
+<p><span id="change"></span><span id="option"></span></p>
+<p id="compare-note"></p>
+<p class="what" id="whatif"></p>
+<button type="button" class="primary" id="compare">Apply this change</button>
+</div></div></section>
+<section class="section evidence" id="evidence">
+<div class="eyebrow">Published evidence &nbsp; / &nbsp; November 2026 review</div>
+<h2>Who Gets Seen First?</h2>
+<p class="lead">All 25 providers published a contact. None of the reviewed pages told people who would review their place in line or when. <a href="https://www.witmark.ai/dai-7-who-gets-seen-first.pdf#page=4">PDF p. 4 ↗</a></p>
+<div class="split"><article><h3>Viz.ai</h3>
+<p>The indications described alerts running alongside standard image reading. The radiology page also offered worklist prioritization.</p>
+<a href="https://www.witmark.ai/dai-7-who-gets-seen-first.pdf#page=11">Read the passage · PDF p. 11 ↗</a></article>
+<article><h3>Aidoc</h3>
+<p>One study linked by Aidoc described an installation that both moved flagged cases up the list and alerted the radiologist. Another tested the two functions separately.</p>
+<a href="https://www.witmark.ai/dai-7-who-gets-seen-first.pdf#page=11">Read the passage · PDF p. 11 ↗</a></article></div>
+<p class="fine">The Index records what providers disclosed at the time of review. The fictional rules and outcomes above do not describe either provider. PDF page numbers count the cover.</p>
+<div class="actions"><a class="primary" href="explorer.html?edition=7#ratings">Explore 25 entries →</a><a href="https://www.witmark.ai/dai-7-who-gets-seen-first.pdf">Read edition 7 ↗</a><a href="worksheet.html">Try the worksheet</a></div>
+</section>
+<section class="section follow"><div><div class="eyebrow">Ask about your own system</div><h2>Who can check how long the people without alerts have been waiting?</h2></div>
+<div class="actions"><a class="primary" href="checkout-fraud.html">Next · Can You Still Buy It? →</a><a href="demos.html">All nine demos</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="by" href="https://www.alexandracary.com/">Alexandra Cary</a> <span> / </span> <a href="https://www.alexandracary.com/papers">On Human Modeling</a>
+<p>Public disclosure research · 2026 · Version 1.1.0</p></div>
+<div><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md">Method and data guide</a><a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite the Index</a><a href="https://github.com/carya-cmd/decision-authority-index">Source code ↗</a></div></div></footer>
+</body></html>
