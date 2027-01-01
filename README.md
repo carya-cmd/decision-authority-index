@@ -1,5 +1,7 @@
 # Decision Authority Index
 
+[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
 **Who decides, and who can undo it?**
 
 [**Try all nine interactive demos**](https://carya-cmd.github.io/decision-authority-index/demos.html) · [Search 226 entries](https://carya-cmd.github.io/decision-authority-index/explorer.html) · [Review a disclosure](https://carya-cmd.github.io/decision-authority-index/worksheet.html) · [Cite the Index](CITATION.cff)

@@ -7,6 +7,8 @@
   <a href="https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff">Cite v1.1.0</a>
 </p>
 
+[![Verify decision-authority-index](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/decision-authority-index/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
 **Who decides, and who can undo it?**
 
 You pass the fraud check. The last pair of shoes has already sold. [Reserve the item during review](https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html), then let the price change. What would it take to restore the original offer?
