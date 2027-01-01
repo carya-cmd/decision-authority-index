@@ -6,7 +6,7 @@
 
 [**Try all nine interactive demos**](https://carya-cmd.github.io/decision-authority-index/demos.html) · [Search 226 entries](https://carya-cmd.github.io/decision-authority-index/explorer.html) · [Review a disclosure](https://carya-cmd.github.io/decision-authority-index/worksheet.html) · [Cite the Index](CITATION.cff)
 
-By [Alexandra Cary](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Witness Mark](https://www.witmark.ai/)
+By [Alexandra Cary](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Witness Mark](https://www.witmark.ai/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
 You pass the fraud check. The last pair of shoes has already sold. What exactly did the store restore?
 

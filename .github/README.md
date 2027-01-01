@@ -13,7 +13,7 @@
 
 **Who decides, and who can undo it?**
 
-You pass the fraud check. The last pair of shoes has already sold. [Reserve the item during review](https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html), then let the price change. What would it take to restore the original offer?
+You pass the fraud check. The last pair of shoes has already sold. [Reserve the item during review](https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html?delay=2&stock=1&price=0), then let the price change. What would it take to restore the original offer?
 
 The *Decision Authority Index* links nine interactive exercises to nine published reports. The dataset covers **904 public disclosure ratings across 226 provider entries**. Each entry concerns one provider in one edition. The ratings describe what the reviewed materials disclose. The scenarios are fictional.
 
@@ -83,6 +83,7 @@ Cary, Alexandra (2026). *[Decision Authority Index. Nine interactive demos and t
 <p align="center">
   <strong><a href="https://www.alexandracary.com/">Alexandra Cary</a></strong> &nbsp; · &nbsp;
   <a href="https://orcid.org/0009-0008-2399-5510">ORCID</a> &nbsp; · &nbsp;
+  <a href="https://openalex.org/authors/A5159573497">OpenAlex</a> &nbsp; · &nbsp;
   <a href="https://www.alexandracary.com/papers">On Human Modeling</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Research profile (PDF)</a>
 </p>
